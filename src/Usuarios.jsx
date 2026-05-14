@@ -6,12 +6,17 @@ export default function Usuarios(){
         <>
         <div>
           <h1>Activesoft</h1>
-          <p>Fazer login</p>
-          <label htmlFor="">Login</label>
+          <p>Criar Conta</p>
+          <label htmlFor="">Nome</label>
+          <input placeholder='Digite seu nome...' type="text" />
+          <label htmlFor="">Email</label>
           <input placeholder='Digite seu email...' type="text" />
           <label htmlFor="">Senha</label>
           <input placeholder='Digite sua senha...' type="password" />
-          <button>Entrar</button>
+          <label htmlFor=""> Confirmar Senha</label>
+          <input placeholder='Digite novamente sua senha...' type="password" />
+          <button>Criar</button>
+          <a href="" className='entrar'>Já tem uma conta? Entrar</a>
           </div>
         </>
     )
